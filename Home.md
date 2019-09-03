@@ -2,15 +2,18 @@
 
 ## **Motivacion**
 
-El proyecto empezó porque desde el día 0 teníamos definido que queríamos realizar un proyecto que se utilice, nuestra directora fue el puente para llegar a eso, cuando nos presentó que necesitaba un sistema para poder manejar las solicitudes de equivalencia.
+El proyecto empezó con la idea de que sea utilizado en la universidad, nuestra directora Gabriela Arevalo nos facilitó nuestro deseo, solicitandonos una aplicación con la que se pueda administrar las solicitudes de equivalencia de materias.
 
 ## **Objetivo** 
 Tiene como objetivo principal, gestionar las solicitudes equivalencias internas y externas de nuestra carrera.
 
 ## **A futuro**
-Extender la utilización del sistema, a la administración general de nuestra universidad.
+Extender la utilización del sistema a las demás carreras de nuestra universidad.
 
-## **Circuito manual** 
+## **Alcance**
+ * - La aplicación no esta destinada para el uso del alumnado.
+ * - La aplicación no finaliza el proceso completo de la otorgación de la equivalencia.
+ * + La aplicación se encarga de comparar l
 
 ## **Casos de Uso principales**
 

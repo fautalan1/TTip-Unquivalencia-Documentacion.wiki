@@ -15,14 +15,14 @@ Extender la utilización del sistema, a la administración general de nuestra un
 ## **Casos de Uso principales**
 
 ### **Realizar una solicitud de equivalencia**
-  *El usuario administrativo se logea
-  *Abre el navBar. 
-  *Selecciona solicitudes. 
-  *Clickea nueva. 
-  *Selecciona si la Solicitud es interna o externa.
-  *Llena un formulario con datos personales,académico y sube un documentación.
-  *Clickea confirmar. 
-  *Es re direccionado al listado de solicitudes por alumnos.
+  1. El usuario administrativo se logea
+  2. Abre el navBar. 
+  3. Selecciona solicitudes. 
+  4. Clickea nueva. 
+  5. Selecciona si la Solicitud es interna o externa.
+  6. Llena un formulario con datos personales,académico y sube un documentación.
+  7. Clickea confirmar. 
+  8. Es re direccionado al listado de solicitudes por alumnos.
 
 ### **Aprobar una solicitud de equivalencia**
   1. El usuario administrativo se logea

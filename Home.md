@@ -41,7 +41,7 @@ Extender la utilización del sistema, a la administración general de nuestra un
 *      6.3.5-El que pidio la opinion repite 6.1 y 6.2.
 
 ## **Repositorios** 
-  * [back-end](https://github.com/pasqualegabriel/tip-backend)
+  * [back-end](https://github.com/pasqualegabriel/TTip-Unquivalencia-BackEnd)
 
 ## **Metodologías de trabajo** 
   * Kanban

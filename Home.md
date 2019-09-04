@@ -13,35 +13,37 @@ Extender la utilización del sistema a las demás carreras de nuestra universida
 ## **Alcance**
  * - La aplicación no esta destinada para el uso del alumnado.
  * - La aplicación no finaliza el proceso completo de la otorgación de la equivalencia.
- * + La aplicación se encarga de comparar l
+ * + La aplicación se encarga de facilitar: el ingreso de datos por alumno, la comparación de los datos de cada solicitud, la comunicación entre el administrador y los profesores.
 
 ## **Casos de Uso principales**
 
 ### **Realizar una solicitud de equivalencia**
-  1. El usuario administrativo se logea
-  2. Abre el navBar. 
-  3. Selecciona solicitudes. 
-  4. Clickea nueva. 
-  5. Selecciona si la Solicitud es interna o externa.
-  6. Llena un formulario con datos personales,académico y sube un documentación.
-  7. Clickea confirmar. 
-  8. Es re direccionado al listado de solicitudes por alumnos.
+  1. El usuario administrativo se loguea.
+  2. Selecciona "nueva solicitud".
+  3. Selecciona si la solicitud es interna o externa.
+  4. El usuario sube un archivo con los datos del alumno y las materias. 
+  5. Clickea confirmar. 
+  5.1. La carga del archivo falla (el archivo no es del formato esperado,etc), muestra mensaje de error.
+  6. Se notifica que la carga ha sido realizada con éxito.  
 
 ### **Aprobar una solicitud de equivalencia**
-  1. El usuario administrativo se logea
-  2. Abre el navBar.
-  3. Selecciona solicitudes.
-  4. En el listado selecciona una.
-  5. visualiza sus los porcentajes de match 
-  6. 
-*      6.1-Aprobar solicitud.
-*      6.2.1-No aprobar Solcitud.
-*      6.2.2-No aprueba la solicitud pero recomienda al solicitante que la utilice para otra equivalencia.
-*      6.3.1-Solicitar opinion a otro Adm.
-*      6.3.2-Enviado de mail a x Adm con el link de la solicitud.
-*      6.3.3-El otro adm entra al link.
-*      6.3.4-El otro adm realiza un comentario dando un visto bueno o malo.
-*      6.3.5-El que pidio la opinion repite 6.1 y 6.2.
+  1. El usuario administrativo se loguea.
+  2. Selecciona "Solicitudes".
+  3. Selecciona una solicitud de un alumno de la lista/tabla de solicitudes.
+  4. Visualiza los datos del alumno de la solicitud.
+  5. Aprobar solicitud.
+  6. Rechazar solicitud.
+  7. Consultar al profesor.
+       7.1. Envía un email al profesor de la materia correspondiente para solicitar opinión.
+
+### **Respuesta del profesor sobre una solicitud**
+  1. El usuario profesor entra al link en el email recibido.
+  2. Visualiza los contenidos minimos y los programas de las materias en comparación.
+  3. Respuesta positiva sobre la solicitud.
+  4. Respuesta negativa sobre la solicitud.
+
+## **Arquitectura**
+Cliente-Servidor
 
 ## **Repositorios** 
   * [back-end](https://github.com/pasqualegabriel/TTip-Unquivalencia-BackEnd)

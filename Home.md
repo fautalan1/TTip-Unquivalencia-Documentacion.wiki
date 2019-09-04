@@ -11,9 +11,11 @@ Tiene como objetivo principal, gestionar las solicitudes equivalencias internas 
 Extender la utilización del sistema a las demás carreras de nuestra universidad.
 
 ## **Alcance**
- * - La aplicación no esta destinada para el uso del alumnado.
- * - La aplicación no finaliza el proceso completo de la otorgación de la equivalencia.
- * + La aplicación se encarga de facilitar: el ingreso de datos por alumno, la comparación de los datos de cada solicitud, la comunicación entre el administrador y los profesores.
+ * \+ La aplicación se encarga de facilitar el ingreso de datos por alumno.
+ * \+ La aplicación se encarga de facilitar la comparación de los datos de cada solicitud.
+ * \+ La aplicación se encarga de facilitar la comunicación entre el administrador y los profesores.
+ * \- La aplicación no esta destinada para el uso del alumnado.
+ * \- La aplicación no finaliza el proceso completo de la otorgación de la equivalencia.
 
 ## **Casos de Uso principales**
 
@@ -22,8 +24,9 @@ Extender la utilización del sistema a las demás carreras de nuestra universida
   2. Selecciona "nueva solicitud".
   3. Selecciona si la solicitud es interna o externa.
   4. El usuario sube un archivo con los datos del alumno y las materias. 
-  5. Clickea confirmar. 
-  5.1. La carga del archivo falla (el archivo no es del formato esperado,etc), muestra mensaje de error.
+  5. Clickea confirmar.<br/>
+     5.1. La carga del archivo falla (el archivo no es del formato esperado,etc), muestra mensaje de error.
+ 
   6. Se notifica que la carga ha sido realizada con éxito.  
 
 ### **Aprobar una solicitud de equivalencia**
@@ -33,7 +36,7 @@ Extender la utilización del sistema a las demás carreras de nuestra universida
   4. Visualiza los datos del alumno de la solicitud.
   5. Aprobar solicitud.
   6. Rechazar solicitud.
-  7. Consultar al profesor.
+  7. Consultar al profesor.<br/>
        7.1. Envía un email al profesor de la materia correspondiente para solicitar opinión.
 
 ### **Respuesta del profesor sobre una solicitud**

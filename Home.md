@@ -50,6 +50,7 @@ Cliente-Servidor
 
 ## **Repositorios** 
   * [back-end](https://github.com/pasqualegabriel/TTip-Unquivalencia-BackEnd)
+  * [front-end](https://github.com/CamilaCintioli/ttip-unquivalencia-frontend)
 
 ## **Metodologías de trabajo** 
   * Kanban

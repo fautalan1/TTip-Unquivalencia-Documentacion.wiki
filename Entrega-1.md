@@ -1,5 +1,11 @@
 ## **Roles** 
 
+# Administrador
+
+# Usuario
+
+# Profesor
+
 ## **Login** 
 
 ## **Casos de uso**

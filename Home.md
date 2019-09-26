@@ -65,7 +65,7 @@ Cliente-Servidor
   * [Git](https://git-scm.com/doc)
 
 ## **Trello**
-  * [UNQuivalencia](https://trello.com/b/AMlxjFNL/tip)
+  * [UNQuivalencias](https://trello.com/b/AMlxjFNL/tip)
 
 
 

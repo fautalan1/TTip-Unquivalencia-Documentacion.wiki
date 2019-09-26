@@ -1,5 +1,7 @@
 # **UNQuivalencia**
 
+
+
 ## **Motivacion**
 
 El proyecto empezó con la idea de que sea utilizado en la universidad, nuestra directora Gabriela Arevalo nos facilitó nuestro deseo, solicitandonos una aplicación con la que se pueda administrar las solicitudes de equivalencia de materias.

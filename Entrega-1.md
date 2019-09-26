@@ -4,6 +4,8 @@
 
 #### Usuario
 
+A diferencia de un administrador, no tendra permisos para registrar, modificar, eliminar a un usuario y tampoco podra aprobar o rechazar una solicitud.
+
 #### Profesor
 
 Solo tendra acceso a:

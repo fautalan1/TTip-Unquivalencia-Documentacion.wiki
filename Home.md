@@ -1,6 +1,6 @@
 # **UNQuivalencia**
 
-
+![Logo-UNQuivalencias](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/logo.jpeg)
 
 ## **Motivacion**
 

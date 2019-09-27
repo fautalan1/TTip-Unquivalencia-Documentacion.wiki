@@ -3,8 +3,8 @@
 #### Administrador
 
 Tendrá acceso total a la aplicación. Pero no podrá:
-- - Responder una solicitud que requiera la opinión de un profesor.
-- - No podrá modificar el password de otros usuarios.
+ * \- Responder una solicitud que requiera la opinión de un profesor.
+ * \- No podrá modificar el password de otros usuarios.
 
 #### Usuario
 

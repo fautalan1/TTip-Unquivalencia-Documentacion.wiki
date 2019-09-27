@@ -2,6 +2,10 @@
 
 #### Administrador
 
+Tendrá acceso total a la aplicación. Pero no podrá:
+- - Responder una solicitud que requiera la opinión de un profesor.
+- - No podrá modificar el password de otros usuarios.
+
 #### Usuario
 
 A diferencia de un administrador, no tendra permisos para registrar, modificar, eliminar a un usuario y tampoco podra aprobar o rechazar una solicitud.

@@ -19,10 +19,12 @@ Solo tendra acceso a:
 
 ## **Login/Registro/Usuarios**
 
-Se agregó una pantalla de inicio de sesion al iniciar la aplicacion donde se solicita el email y password. En caso de no estar registrado, solo un administrador puede registrar nuevos usuarios y darles permisos. Para ello cuenta con una ventana donde puede visualizar todos usuarios con difentes filtros para poder modificarlos, dar permisos y eliminar. A la hora de registrar un usuario se pedira los datos minimos, como nombre, apellido, email, donde este ultimo es unico y no puede repetirse. El password se genera automaticamente y es enviado por al email del nuevo usuario registrado, el cual va a poder modificar una vez iniciada la sesion.
+Se agregó una pantalla de inicio de sesión al iniciar la aplicación donde se solicita el email y password. En caso de no estar registrado, solo un administrador puede registrar nuevos usuarios y darles permisos. Para ello cuenta con una ventana donde puede visualizar todos usuarios con difentes filtros para poder modificarlos, dar permisos y eliminar. A la hora de registrar un usuario se pedira los datos minimos, como nombre, apellido, email, donde este ultimo es unico y no puede repetirse. El password se genera automaticamente y es enviado por al email del nuevo usuario registrado, el cual va a poder modificar una vez iniciada la sesion.
 
 ## **Casos de uso**
 
 ## **Solicitudes internas y externas**
+Existen dos tipos de equivalencias en el sistema: las internas y las externas. Las internas solicitan la equivalencia de una materia dada en cualquier carrera de la Universidad Nacional de Quilmes por una materia dentro de la Tecnicatura o Licenciatura. Las externas, en cambio, piden la equivalencia de una o más materias dadas en alguna universidad por una materia de TPI o LIC. Al formulario de carga de solicitud, se le ha agregado un campo para indicar si las solicitudes a cargar son internas o externas y dependiendo el modo, se visualizará los campos correspondientes. 
 
 ## **Visualizar solicitudes**
+Con el objetivo de mejorar la experiencia al usuario, agregamos a la vista de la solicitud una manera de visualizar la cantidad de solicitudes del estudiante, el estado (APROBADA, RECHAZADA o SIN EVALUAR) de cada una de ellas y un link para acceder a la solicitud correspondiente, de modo que el usuario no tendrá que entrar y salir constantemente para analizar las solicitudes del alumno.

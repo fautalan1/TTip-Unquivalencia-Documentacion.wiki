@@ -1,1 +1,11 @@
-![Estados de una solicitud](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/estadosDeUnaSolicitud.jpg)
+## **Nuevas solicitudes** 
+
+## **Acceso a las otras solicitudes de un expediente** 
+
+## **Ayudas y recomendaciones sobre una solicitud** 
+
+## **Vista de usuarios** 
+
+## **Validaciones en el log in** 
+
+## **Log out** 

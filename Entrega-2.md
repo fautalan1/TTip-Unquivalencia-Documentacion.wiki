@@ -1,1 +1,1 @@
-https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/estadosDeUnaSolicitud.jpg
+![Estados de una solicitud](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/estadosDeUnaSolicitud.jpg)

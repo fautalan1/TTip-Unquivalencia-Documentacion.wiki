@@ -1,1 +1,1 @@
-Entrega 2
+https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/estadosDeUnaSolicitud.jpg

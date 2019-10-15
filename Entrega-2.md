@@ -9,7 +9,7 @@ Para facilitar la resolución sobre una solicitud, se mostrarán las siguientes 
 - Existe una solicitud idéntica aprobada pero varía el año del plan de origen.
 - Existe una solicitud aprobada dónde requiere otras materias para que sea idéntica a una dada.
 - Existe una solicitud aprobada dónde requiere otras materias para que sea idéntica a una dada pero varía el año del plan de origen
-- Se muestran las solicitudes negadas que sean idénticas o se aproximan a la solicitada.
+- Se muestran las solicitudes negadas o giradas (por ejemplo a idiomas) que sean idénticas o se aproximan a la solicitada.
 
 ## **Vista de usuarios** 
 

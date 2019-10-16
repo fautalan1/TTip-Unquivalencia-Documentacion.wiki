@@ -19,7 +19,14 @@ Todos los administradores tendrán acceso a una pantalla donde podrán visualiza
 Los usuarios (rol) solo van a poder visualizar la lista pero no agregar nuevos usuarios.
 Los profesores no tendrán acceso a dicha pantalla.
 
-## **Validaciones en el log in** 
+## **Validaciones en el log in**
+
+A la hora de loguiarse al sistema, se mostrarán los siguientes mensajes en caso de error en los campos de email y/o contraseña:
+
+- .
+- .
+- .
+- .
 
 ## **Log out**
 

@@ -1,6 +1,8 @@
 ## **Nuevas solicitudes** 
 
-## **Acceso a las otras solicitudes de un expediente** 
+## **Acceso a las otras solicitudes de un expediente**
+
+La ventana donde se muestra la visualización para la toma de desiciones sobre una solicitud, contará con un stepper el cual permitirá el cambio de solicitud del mismo expediente para agilizar el proceso y también poder visualizar en cada icono del stepper el estado de cada una.
 
 ## **Ayudas y recomendaciones sobre una solicitud**
 

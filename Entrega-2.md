@@ -29,11 +29,11 @@ Los profesores no tendrán acceso a dicha pantalla.
 ## **Validaciones en el log in**
 
 A la hora de loguiarse al sistema, se mostrarán los siguientes mensajes en caso de error en los campos de email y/o contraseña:
-
-- .
-- .
-- .
-- .
+- Email invalido: Cuando el email ingresado no cumple con un dominio válido.
+- Password invalido: 
+- Email inexistente: Cuando no existe el email en la base de datos.
+- Password incorrecto:
+- Ya existe el email:
 
 ## **Log out**
 

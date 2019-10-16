@@ -1,6 +1,6 @@
 ## **Nuevas solicitudes**
 
-Para facilitar el arduo trabajo de agregar todas los expedientes y solicitudes al sistema, se proveerá un pantalla donde solo se cargarán expedientes de a uno. Y el la pantalla donde se visualizan se proveerá un acceso a la creación de una solicitud para dicho expediente.
+Para facilitar el trabajo de agregar todas los expedientes y solicitudes al sistema, se proveerá un pantalla donde solo se cargarán expedientes de a uno. Y el la pantalla donde se visualizan se proveerá un acceso a la creación de una solicitud para dicho expediente.
 La carga de expedientes contará con las siguientes validaciónes:
 - .
 

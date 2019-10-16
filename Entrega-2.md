@@ -11,7 +11,11 @@ Para facilitar la resolución sobre una solicitud, se mostrarán las siguientes 
 - Existe una solicitud aprobada dónde requiere otras materias para que sea idéntica a una dada pero varía el año del plan de origen
 - Se muestran las solicitudes negadas o giradas (por ejemplo a idiomas) que sean idénticas o se aproximan a la solicitada.
 
-## **Vista de usuarios** 
+## **Vista de usuarios**
+
+Todos los administradores tendrán acceso a una pantalla donde podrán visualizar en un listado a todos los usuarios registrados en el sistema donde también podrán agregar nuevos especificando nombre, apellido, email y rol. Donde al nuevo usuario le estará llegando el correo de bienvenida a la aplicación con su password para poder ingresar.
+Los usuarios (rol) solo van a poder visualizar la lista pero no agregar nuevos usuarios.
+Los profesores no tendrán acceso a dicha pantalla.
 
 ## **Validaciones en el log in** 
 

@@ -15,4 +15,7 @@ Para facilitar la resolución sobre una solicitud, se mostrarán las siguientes 
 
 ## **Validaciones en el log in** 
 
-## **Log out** 
+## **Log out**
+
+Al desloguiarse de la aplicación quedarán automáticamente todas las sesiones desabilitadas del mismo o cualquier dispositivo, por lo que requerirá loguiarse para volver acceder.
+En caso de que una sesión esté activa durante el lapso de diez horas, solo quedará invalido dicha sesión.

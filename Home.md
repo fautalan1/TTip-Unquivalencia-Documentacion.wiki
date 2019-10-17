@@ -22,22 +22,6 @@ Extender la utilización del sistema a las demás carreras de nuestra universida
  * \- La aplicación no esta destinada para el uso del alumnado.
  * \- La aplicación no finaliza el proceso completo de la otorgación de la equivalencia.
 
-## **Casos de Uso**
-
-[Casos de Uso](https://github.com/fautalan1/TTip-Unquivalencia-Documentacion/wiki/Casos-de-Uso)
-
-## **Arquitectura**
-
-[Cliente-Servidor](https://github.com/fautalan1/TTip-Unquivalencia-Documentacion/wiki/Arquitectura)
-
-## **Estados de una solicitud**
-
-[Estados de una solicitud](https://github.com/fautalan1/TTip-Unquivalencia-Documentacion/wiki/Estados-de-una-solicitud)
-
-## **Modelo Entidad Relación**
-
-[Modelo Entidad Relación](https://github.com/fautalan1/TTip-Unquivalencia-Documentacion/wiki/Modelo-Entidad-Relaci%C3%B3n)
-
 ## **Repositorios** 
   * [back-end](https://github.com/pasqualegabriel/TTip-Unquivalencia-BackEnd)
   * [front-end](https://github.com/CamilaCintioli/ttip-unquivalencia-frontend)

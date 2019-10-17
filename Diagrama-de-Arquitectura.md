@@ -1,0 +1,1 @@
+![Diagrama de Arquitectura](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/arquitectura.jpeg)

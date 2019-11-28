@@ -1,1 +1,1 @@
-![Modelo entidad relacion](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/UNQuivalencias.png)
+![Modelo entidad relacion](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/UNQuivalencias.jpeg)

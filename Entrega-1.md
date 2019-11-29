@@ -29,6 +29,6 @@ Con el objetivo de mejorar la experiencia al usuario, agregamos a la vista de la
 
 ## **Casos de uso**  
 
-![casos de uso entrega 4](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/casos%20de%20uso%20entrega%203.png)
+![casos de uso entrega 1](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/casos%20de%20uso%20entrega%201.png)
 
-![casos de uso entrega 4 login](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/login2.png)
+![casos de uso entrega 1 login](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/login1.png)

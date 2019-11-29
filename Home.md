@@ -36,6 +36,10 @@ Extender la utilización del sistema a las demás carreras de nuestra universida
   * [React Js]()
   * [Git](https://git-scm.com/doc)
 
+## **Presentaciones**
+  * [Prueba de concepto](https://github.com/fautalan1/TTip-Unquivalencia-Documentacion/blob/master/UNQuivalencias.pptx.pdf)
+  * [Entrega final](https://trello.com/b/AMlxjFNL/tip)
+
 ## **Trello**
   * [UNQuivalencias](https://trello.com/b/AMlxjFNL/tip)
 

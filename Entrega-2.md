@@ -42,6 +42,6 @@ En caso de que una sesión esté activa durante el lapso de diez horas, solo que
 
 ## **Casos de uso**  
 
-![casos de uso entrega 4](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/casos%20de%20uso%20entrega%203.png)
+![casos de uso entrega 4](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/casos%20de%20uso%20entrega%202.png)
 
 ![casos de uso entrega 4 login](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/login2.png)

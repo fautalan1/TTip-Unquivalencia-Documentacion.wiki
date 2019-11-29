@@ -1,1 +1,5 @@
-![Diagrama de Arquitectura](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/arquitectura.jpeg)
+## **Diagrama de arquitectura**
+
+![Diagrama de Arquitectura General](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/Diagrama%20de%20arquitectura%201.png)
+
+![Diagrama de Arquitectura. Caso de uso: Crear expediente](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/Diagrama%20de%20Arquitectura%202.png)

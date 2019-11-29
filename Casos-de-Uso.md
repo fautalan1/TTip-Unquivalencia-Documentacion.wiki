@@ -1,5 +1,7 @@
 ![Casos de Uso](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/casosDeUsoGralT.png)
 
+![Login](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/casosDeUsoLoginG.png)
+
 ### **Cargar solicitud**
   1. El usuario administrativo se loguea.
   2. Selecciona "nueva solicitud".

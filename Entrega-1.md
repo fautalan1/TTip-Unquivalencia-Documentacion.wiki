@@ -26,3 +26,9 @@ Existen dos tipos de equivalencias en el sistema: las internas y las externas. L
 
 ## **Visualizar solicitudes**
 Con el objetivo de mejorar la experiencia al usuario, agregamos a la vista de la solicitud una manera de visualizar la cantidad de solicitudes del estudiante, el estado (aprobada, rechazada o sin evaluar) de cada una de ellas y un link para acceder a la solicitud correspondiente, de modo que el usuario no tendrá que cambiar de vistas constantemente para analizar las solicitudes de un alumno.
+
+## **Casos de uso**  
+
+![casos de uso entrega 4](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/casos%20de%20uso%20entrega%203.png)
+
+![casos de uso entrega 4 login](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/login2.png)

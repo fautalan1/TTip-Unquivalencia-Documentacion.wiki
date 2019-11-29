@@ -1,4 +1,4 @@
-![Casos de Uso](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/casosDeUsoGralT.png)
+![Casos de Uso](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/casos%20de%20uso%20general%20completo.png)
 
 ![Login](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/casosDeUsoLoginG.png)
 

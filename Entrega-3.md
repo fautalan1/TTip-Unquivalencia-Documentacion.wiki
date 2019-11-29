@@ -45,5 +45,9 @@ Al realizar una de las siguientes acciones dentro de la aplicación,  los usuari
 - Consultar solicitud (en la vista del administrador)
 - Crear usuario (en la vista del administrador)
 
+## **Casos de uso**  
 
+![casos de uso entrega 4](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/casos%20de%20uso%20entrega%203.png)
+
+![casos de uso entrega 4 login](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/login2.png)
 

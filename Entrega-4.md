@@ -1,4 +1,4 @@
-## **Estados de solicitud**  
+## **Casos de uso**  
 
 ![casos de uso entrega 4](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/casos%20de%20uso%20entrega%204.png)
 

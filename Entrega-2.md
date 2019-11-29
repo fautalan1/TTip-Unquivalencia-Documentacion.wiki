@@ -38,3 +38,9 @@ A la hora de loguiarse al sistema, se mostrarán los siguientes mensajes en caso
 
 Al desloguiarse de la aplicación quedarán automáticamente todas las sesiones desabilitadas del mismo o cualquier dispositivo, por lo que requerirá loguiarse para volver acceder.
 En caso de que una sesión esté activa durante el lapso de diez horas, solo quedará invalido dicha sesión.
+
+## **Casos de uso**  
+
+![casos de uso entrega 4](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/casos%20de%20uso%20entrega%203.png)
+
+![casos de uso entrega 4 login](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/login2.png)

@@ -1,11 +1,12 @@
 ## **Nuevas solicitudes**
 
 Para facilitar el trabajo de agregar todas los expedientes y solicitudes al sistema, se proveerá un pantalla donde solo se cargarán expedientes de a uno. Y el la pantalla donde se visualizan se proveerá un acceso a la creación de una solicitud para dicho expediente.
-La carga de expedientes contará con las siguientes validaciónes:
-- .
+La carga de expedientes contará con las siguientes validaciones:
+- El número de expediente, el año de la nota y el nombre y apellido del alumno son campos obligatorios.
 
-Y la carga de una solicitud contará con:
-- .
+Y la carga de una solicitud contará con los siguientes campos obligatorios:
+- Universidad de origen, carrera de origen, año del plan de la materia origen, nombre de la materia.
+- Carrera y nombre de la materia perteneciente a la Universidad Nacional de Quilmes.
 
 ## **Acceso a las otras solicitudes de un expediente**
 

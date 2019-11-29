@@ -1,4 +1,4 @@
-![Casos de Uso](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/casosDeUso.jpeg)
+![Casos de Uso](https://raw.githubusercontent.com/fautalan1/TTip-Unquivalencia-Documentacion/master/casosDeUsoGralT.png)
 
 ### **Crear solicitud**
   1. El usuario administrativo se loguea.

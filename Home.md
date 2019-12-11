@@ -38,7 +38,7 @@ Extender la utilización del sistema a las demás carreras de nuestra universida
 
 ## **Presentaciones**
   * [Prueba de concepto](https://github.com/fautalan1/TTip-Unquivalencia-Documentacion/blob/master/UNQuivalencias.pptx.pdf)
-  * [Entrega final](https://trello.com/b/AMlxjFNL/tip)
+  * [Entrega final](https://github.com/fautalan1/TTip-Unquivalencia-Documentacion/blob/master/UNQuivalencias.pdf)
 
 ## **Trello**
   * [UNQuivalencias](https://trello.com/b/AMlxjFNL/tip)
